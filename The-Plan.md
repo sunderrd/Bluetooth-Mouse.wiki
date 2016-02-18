@@ -2,3 +2,4 @@
 The goal of this project is to create a Bluetooth mouse substitute, powered by an Arduino and controlled by push buttons to act as a standard Bluetooth HID. To create the mouse substitute, a Bluefruit EZ-Key will be integrated with an Arduino board to connect wirelessly with a personal computer. The incorporation of the Bluetooth link will contribute to the Glove Controller project that will be designed by Scott McCartney, Dharini Parthasarathy, Adin Richardson, and Ryan Sunderhaus.
 
 ## More details
+To create the project, and Arduino Uno will be connected to a series of push buttons (and possibly other very simple inputs). The Arduino will then communicate with the Bluefruit via the software serial pins to send the desired commands to the personal computer. The Bluefruit EZ-Key acts as a bluetooth HID that can connect with a personal computer by standard wireless means (the same as any regular Bluetooth mouse).
