@@ -1,1 +1,1 @@
-Details and shit
+Created by: Ryan Sunderhaus
