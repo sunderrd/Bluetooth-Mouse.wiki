@@ -1,7 +1,7 @@
 ### Bluefruit EZ-Key
-- Created by: Adafruit
+- Created by: Adafruit  
 - Cost: $19.95
-- 
+- details
 
 The Bluefruit EZ-Key can connect to any bluetooth enabled device capable of receiving HID commands. To connect with a device,
 
