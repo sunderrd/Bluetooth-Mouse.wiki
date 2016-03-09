@@ -28,6 +28,8 @@ Adafruit provides documentation on the device, including the given report codes 
 
 The x and y directional parameters can be between -127 to 127. The values correlate to relative movement of the cursor on the screen, rather than absolute. This means that a value of 10 for x will move the mouse 10 units to the right of where it is currently located, not unit 10 of the screen. The button parameter is a bit mask of the different possible buttons, which bit 0 correlating to button 0 (left click), bit 1 to button 1 (right click), etc.
 
+[NEXT PAGE](https://github.com/sunderrd/Bluetooth-Mouse/wiki/The-Circuit)
+
 ### Sources / Additional Links:  
 [Bluefruit EZ-Key](https://www.adafruit.com/products/1535)  
 [Adafruit Documentation - General](https://learn.adafruit.com/introducing-bluefruit-ez-key-diy-bluetooth-hid-keyboard/overview)  
