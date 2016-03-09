@@ -1,3 +1,6 @@
+![The Chip](https://learn.adafruit.com/system/guides/images/000/000/379/medium800/1535_LRG.jpg?1448301430)  
+[image from [Adafruit.com](https://learn.adafruit.com/introducing-bluefruit-ez-key-diy-bluetooth-hid-keyboard/sending-keys-via-serial#raw-hid-mouse-reports)]
+
 ### Bluefruit EZ-Key
 - Created by: Adafruit  
 - Cost: $19.95
@@ -9,7 +12,7 @@ The Bluefruit EZ-Key can connect to any bluetooth enabled device capable of rece
 
 The chip has 12 input pins that act as keyboard/mouse commands. The pins are active-low and when connected to ground, one of twelve keys is sent to the paired device. These pins were not used for this project; rather, the chip's serial pins were connected with an Arduino Uno, which sends commands to the chip to control the signals sent via bluetooth.
 
-Adafruit provides documentation on the device, including the given report codes for given mouse commands. It also provided the following Arduino function that outputs the mouse commands to the chip, given three inputs: an x and y direction of movement and a byte whose bits correlate to given button press inputs.
+Adafruit provides documentation on the device, including the given report codes for given mouse commands. It also provided the following Arduino function that outputs the mouse commands to the chip, given three parameters: an x and y direction of movement and a byte whose bits correlate to given button press inputs.
 
     void mouseCommand(uint8_t buttons, uint8_t x, uint8_t y) {
       Serial.write(0xFD);
