@@ -5,7 +5,7 @@
 - Potentiometer
 - 6 10kΩ resistors
 
-![circuit]()
+![circuit](https://raw.githubusercontent.com/sunderrd/Bluetooth-Mouse/master/Images/Schematic.png)
 
 The Bluefruit chip is connected to the Arduino's 5V power supply and ground. The UART RX pin on the chip is connected to the TX pin on the Arduino Uno to allow for serial communication. The TX pin on the chip was disconnected from the Arduino's RX pin during testing, as the chip does not send necessary information to the Uno, and the Uno malfunctioned while uploading code while connected.
 
