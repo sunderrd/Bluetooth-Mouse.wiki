@@ -13,4 +13,6 @@ Four push buttons are arranged in a diamond shape to act as the four directional
 
 Lastly, there is a potentiometer that is connected to 5V, ground and an analog input pin on the Arduino. This allows the Arduino to read varying inputs, based on how much the potentiometer dial is turned. The values read by the Arduino range from 0-1023. These readings are used to determine the speed that the cursor will move when the directional push buttons are pressed.
 
+![Final product](https://github.com/sunderrd/Bluetooth-Mouse/raw/master/Images/Circuit_Picture.JPG)
+
 ### [NEXT PAGE](https://github.com/sunderrd/Bluetooth-Mouse/wiki/The-Code)
