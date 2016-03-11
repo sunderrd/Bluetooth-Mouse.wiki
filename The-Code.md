@@ -80,7 +80,7 @@ In addition, the button command byte had to be set. To set it, the Arduino reads
 
 This code does not support more than one button press at the same time and prioritizes the left button over the right; however, it would be possible to allow multiple commands to be sent by bit shifting a high value into the corresponding bits.
 
-Finally, the main loop command was created to control the input and output functions. The values from the input functions 'setMoveX()', 'setMoveY()' and 'setButtons()' are stored and, when a button is pressed, the values are sent to the Bluefruit chip.
+Finally, the main loop command was created to control the input and output functions. The values from the input functions `setMoveX()`, `setMoveY()` and `setButtons()` are stored and, when a button is pressed, the values are sent to the Bluefruit chip.
 
     void loop() {
       byte move_x, move_y = 0;
@@ -97,7 +97,7 @@ Finally, the main loop command was created to control the input and output funct
 
 It was necessary to only send values to the chip when buttons are pressed, as sending continuous commands led the mouse commands received by the paired device would be delayed.
 
-In order to determine if a button as been pressed, and therefore a command needs to be sent, the 'hasCommand()' function was created, which returns true if any button pin is high:
+In order to determine if a button as been pressed, and therefore a command needs to be sent, the `hasCommand()` function was created, which returns true if any button pin is high:
 
     boolean hasCommand() {
       return digitalRead(left) || digitalRead(right) || digitalRead(up) || digitalRead(down) || digitalRead(left_click) || digitalRead(right_click);
