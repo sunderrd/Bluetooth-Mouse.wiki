@@ -1,5 +1,5 @@
-![Final product](https://github.com/sunderrd/Bluetooth-Mouse/raw/master/Images/Circuit_Picture.JPG)
-
 The final project worked as expected. The device pairs with any laptop or other bluetooth device via the same means as any other bluetooth HID device. The directional buttons control the mouse movement, with the speed determined by the potentiometer included on the device, and two buttons that act as left and right clicks respectively.
 
 [Video demonstration of bluetooth mouse in use](https://drive.google.com/file/d/0B0YBT5U1LLswVDNQdnpRN2Itemc/view?usp=sharing)
+
+The only aspect of the project that failed to be produced was scrolling capabilities, as the chip appears to be incapable of sending scrolling commands via bluetooth in it's current state. As scrolling capabilities will likely be an important factor in the glove controller project that this will be utilized in, a similar, but different chip will likely be needed; one with serial communication rather than a keyboard emulator, which will require additional support on the paired devices (i.e. computers).
